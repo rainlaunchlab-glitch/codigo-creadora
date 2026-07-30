@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tu primera marca pagada en 30 días — Mariana Reina</title>
+<meta name="description" content="El Código Creadora Rentable™: el sistema para conseguir tu primera marca pagada en 30 días, sin importar cuántos seguidores tengas hoy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --purple:#861962;
+    --purple-deep:#511038;
+    --purple-pale:#f6e9f1;
+    --pink:#fea6e8;
+    --pink-soft:#fff0fb;
+    --gold:#f2dd9b;
+    --gold-deep:#c9a552;
+    --gold-pale:#fbf4e0;
+    --cream:#fffbf7;
+    --white:#ffffff;
+    --ink:#2b1224;
+    --ink-dim:#6e5266;
+    --line: rgba(134,25,98,0.13);
+    --shadow: 0 24px 70px rgba(92,15,68,0.16);
+    --shadow-soft: 0 14px 40px rgba(92,15,68,0.10);
+    --shadow-lift: 0 30px 60px rgba(92,15,68,0.22);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth; overflow-x:hidden; max-width:100vw;}
+  body{
+    font-family:'Inter', sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    overflow-x:hidden;
+    max-width:100vw;
+    line-height:1.65;
+  }
+  img{max-width:100%; display:block;}
+  a{color:inherit; text-decoration:none;}
+  ul{list-style:none;}
+  .wrap{max-width:1160px; margin:0 auto; padding:0 24px; position:relative; z-index:2;}
+  h1,h2,h3,.serif{font-family:'Playfair Display', serif;}
+  .script{font-family:'Cormorant Garamond', serif; font-style:italic;}
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:'Inter', sans-serif; font-weight:700; letter-spacing:.14em; text-transform:uppercase;
+    font-size:.72rem; color:var(--purple);
+    border:1px solid var(--line); padding:8px 16px; border-radius:999px;
+    background:var(--purple-pale);
+  }
+  .section-title{
+    font-size: clamp(1.9rem, 3.6vw, 2.9rem);
+    font-weight:700; line-height:1.16; color:var(--purple-deep);
+    letter-spacing:-0.01em;
+  }
+  .section-title .script{ color:var(--pink); font-weight:600; -webkit-text-stroke:.3px var(--purple); }
+  .section-lead{ color:var(--ink-dim); font-size:1.05rem; max-width:640px; margin-top:14px; }
+  .center{text-align:center; margin-left:auto; margin-right:auto;}
+  section{position:relative; padding:110px 0; overflow:hidden;}
+  section.tight{padding:76px 0;}
+  .section-white{background:var(--white);}
+
+  .blob{position:absolute; border-radius:50%; filter:blur(70px); opacity:.55; z-index:0; pointer-events:none;}
+  .blob.pink{background:radial-gradient(circle,var(--pink),transparent 70%);}
+  .blob.gold{background:radial-gradient(circle,var(--gold),transparent 70%);}
+  .blob.purple{background:radial-gradient(circle,var(--purple),transparent 70%); opacity:.28;}
+
+  @keyframes floaty{ 0%,100%{transform:translateY(0) rotate(var(--r,0deg));} 50%{transform:translateY(-18px) rotate(var(--r,0deg));} }
+  @keyframes floatyWide{ 0%,100%{transform:translate(0,0) rotate(var(--r,0deg));} 50%{transform:translate(10px,-22px) rotate(var(--r,0deg));} }
+  @keyframes spinSlow{ from{transform:rotate(0deg);} to{transform:rotate(360deg);} }
+  @keyframes drift{ 0%{transform:translate(0,0);} 50%{transform:translate(30px,-40px);} 100%{transform:translate(0,0);} }
+  .floaty{ animation:floaty 5.5s ease-in-out infinite; }
+  .floaty-wide{ animation:floatyWide 7s ease-in-out infinite; }
+  .float-slow{ animation:drift 14s ease-in-out infinite; }
+  .spin-slow{ animation:spinSlow 18s linear infinite; }
+
+  .sparkle{ position:absolute; color:var(--gold-deep); font-size:1.6rem; z-index:1; filter:drop-shadow(0 4px 10px rgba(201,165,82,.4)); pointer-events:none; }
+  .sparkle.sm{font-size:1rem;}
+  .sparkle.lg{font-size:2.2rem;}
+  .sparkle.pink{color:var(--pink);}
+
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:10px;
+    font-family:'Inter', sans-serif; font-weight:700; font-size:1rem;
+    padding:19px 38px; border-radius:100px; cursor:pointer; border:none;
+    transition: transform .25s ease, box-shadow .25s ease, filter .25s ease;
+    white-space:normal; text-align:center; max-width:100%;
+  }
+  .btn-main{
+    background:linear-gradient(120deg, var(--pink), var(--purple) 75%);
+    color:var(--white);
+    box-shadow: 0 14px 32px rgba(134,25,98,0.35), inset 0 1px 0 rgba(255,255,255,.3);
+  }
+  .btn-main:hover{ transform:translateY(-3px) scale(1.02); box-shadow:0 20px 44px rgba(134,25,98,0.45);}
+  .btn-block{width:100%;}
+  .btn-sm{padding:12px 22px; font-size:.85rem;}
+  .btn-gold{
+    background:linear-gradient(120deg, var(--gold), var(--gold-deep));
+    color:var(--purple-deep);
+    box-shadow:0 14px 30px rgba(201,165,82,0.4);
+  }
+  .btn-gold:hover{transform:translateY(-3px) scale(1.02); box-shadow:0 18px 38px rgba(201,165,82,0.5);}
+
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    background:rgba(255,251,247,0.78); backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+    transition:box-shadow .3s ease;
+  }
+  .nav{ display:flex; align-items:center; justify-content:space-between; padding:14px 24px; max-width:1160px; margin:0 auto; }
+  .logo{ display:flex; align-items:center; gap:10px; font-family:'Playfair Display', serif; font-weight:700; font-size:1.05rem; color:var(--purple-deep); }
+  .logo .stamp{
+    width:36px; height:36px; border-radius:50%; border:1.5px solid var(--gold-deep);
+    display:flex; align-items:center; justify-content:center; font-size:1rem;
+    color:var(--purple); flex-shrink:0; background:var(--gold-pale);
+  }
+  .logo small{display:block; font-family:'Inter',sans-serif; font-weight:600; font-size:.6rem; letter-spacing:.16em; color:var(--purple); text-transform:uppercase;}
+
+  .hero{
+    padding:150px 0 60px;
+    background:
+      radial-gradient(ellipse 900px 560px at 82% -10%, rgba(254,166,232,0.35), transparent 60%),
+      radial-gradient(ellipse 700px 700px at -10% 20%, rgba(242,221,155,0.5), transparent 60%),
+      linear-gradient(180deg, var(--cream) 0%, var(--white) 100%);
+  }
+  .hero-copy{ max-width:760px; margin:0 auto; text-align:center; }
+  .hero h1{ font-size:clamp(2.1rem, 4.6vw, 3.3rem); line-height:1.14; margin-top:20px; color:var(--purple-deep); letter-spacing:-0.01em; }
+  .hero h1 .script{ color:var(--pink); display:block; font-size:1.05em; margin-top:6px; }
+  .hero-sub{ font-size:1.08rem; color:var(--ink-dim); margin-top:18px; max-width:560px; margin-left:auto; margin-right:auto; }
+  .hero-cta{margin-top:30px; display:flex; flex-direction:column; align-items:center; gap:14px;}
+  .hero-trust{font-size:.84rem; color:var(--ink-dim); display:flex; gap:8px; flex-wrap:wrap; align-items:center; justify-content:center;}
+  .hero-trust b{color:var(--purple);}
+  .hero-proof{
+    margin-top:20px; font-size:.86rem; color:var(--purple); font-weight:600;
+    background:var(--purple-pale); display:inline-flex; padding:10px 20px; border-radius:999px; max-width:100%;
+  }
+
+  .hero-visual{ position:relative; max-width:420px; margin:56px auto 0; }
+  .hero-visual .frame{
+    border-radius:28px; overflow:hidden; box-shadow:var(--shadow-lift);
+    aspect-ratio:4/5; border:1px solid rgba(255,255,255,.4);
+  }
+  .hero-visual .frame img{ width:100%; height:100%; object-fit:cover; }
+  .hero-visual .product{
+    position:absolute; width:44%; bottom:-58px; left:-42px; z-index:3;
+    filter:drop-shadow(0 26px 40px rgba(92,15,68,.35));
+  }
+  .hero-badge{ position:absolute; bottom:-16px; right:-16px; width:104px; z-index:3; }
+  .hero-sparkle-1{ top:-26px; left:-20px; }
+  .hero-sparkle-2{ top:30%; right:-30px; }
+
+  .marquee-sec{ padding:56px 0; background:var(--white); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  .marquee-title{ text-align:center; font-size:.78rem; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-dim); font-weight:700; margin-bottom:28px; }
+  .marquee-track{ display:flex; width:max-content; animation:marquee 50s linear infinite; align-items:center; }
+  .marquee-track img{ height:64px; width:auto; margin:0 30px; opacity:.92; }
+  @keyframes marquee{ from{transform:translateX(0);} to{transform:translateX(-50%);} }
+
+  .fit-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:16px; margin-top:40px;}
+  .fit-card{
+    display:flex; gap:16px; align-items:flex-start;
+    background:var(--white); border:1px solid var(--line); box-shadow:var(--shadow-soft); border-radius:16px; padding:22px;
+    transition:transform .3s ease;
+  }
+  .fit-card:hover{ transform:translateY(-4px); }
+  .fit-card .ic{ width:34px; height:34px; border-radius:50%; flex-shrink:0; display:flex; align-items:center; justify-content:center; font-size:1rem; background:rgba(134,25,98,.1); }
+  .fit-card h3{ font-size:1.02rem; color:var(--purple-deep); margin-bottom:6px; }
+  .fit-card p{font-size:.92rem; color:var(--ink-dim);}
+
+  .check-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:14px; margin-top:40px;}
+  .check-card{ display:flex; gap:14px; align-items:flex-start; background:var(--white); border:1px solid var(--line); box-shadow:var(--shadow-soft); border-radius:16px; padding:20px; }
+  .check-card .ic{ width:28px; height:28px; border-radius:50%; background:rgba(134,25,98,.12); color:var(--purple); flex-shrink:0; display:flex; align-items:center; justify-content:center; font-size:.85rem; font-weight:700; }
+  .check-card p{font-size:.95rem; color:var(--ink); font-weight:600;}
+
+  .roadmap-visual{ margin:50px auto 0; max-width:900px; border-radius:24px; overflow:hidden; box-shadow:var(--shadow); }
+
+  .pillar-row{ display:grid; grid-template-columns:.85fr 1.15fr; gap:50px; align-items:center; margin-top:70px; }
+  .pillar-row.rev{ grid-template-columns:1.15fr .85fr; }
+  .pillar-row.rev .pillar-copy{ order:2; }
+  .pillar-row.rev .pillar-shot{ order:1; }
+  .pillar-shot{ position:relative; display:flex; justify-content:center; }
+  .pillar-shot img{ max-width:78%; filter:drop-shadow(0 26px 40px rgba(92,15,68,.22)); }
+  .pillar-num{
+    width:48px; height:48px; border-radius:50%; background:linear-gradient(135deg,var(--pink),var(--purple));
+    color:#fff; display:flex; align-items:center; justify-content:center; font-family:'Playfair Display',serif; font-weight:700; font-size:1.1rem;
+    margin-bottom:16px;
+  }
+  .pillar-copy h3{ font-size:1.4rem; color:var(--purple-deep); margin-bottom:10px; }
+  .pillar-copy p{ font-size:.98rem; color:var(--ink-dim); }
+  .pillar-copy .deliver{ margin-top:12px; font-size:.9rem; color:var(--purple); font-weight:600; }
+  .roadmap-value{
+    margin-top:56px; text-align:center; font-family:'Playfair Display', serif; font-style:italic;
+    font-size:1.15rem; color:var(--purple-deep); background:var(--purple-pale); border-radius:16px;
+    padding:22px; max-width:720px; margin-left:auto; margin-right:auto;
+  }
+
+  .vs-wrap{ margin-top:44px; display:flex; flex-direction:column; gap:14px; }
+  .vs-row{ display:grid; grid-template-columns:1fr auto 1fr; gap:18px; align-items:center; background:var(--white); border:1px solid var(--line); box-shadow:var(--shadow-soft); border-radius:18px; padding:20px 26px; }
+  .vs-row .no{ font-size:.92rem; color:var(--ink-dim); }
+  .vs-row .no b{ display:block; font-size:.68rem; letter-spacing:.1em; text-transform:uppercase; color:#b23a7c; margin-bottom:4px; }
+  .vs-row .arrow{ color:var(--pink); font-size:1.4rem; flex-shrink:0; }
+  .vs-row .yes{ font-size:.92rem; color:var(--ink); font-weight:600; }
+  .vs-row .yes b{ display:block; font-size:.68rem; letter-spacing:.1em; text-transform:uppercase; color:var(--purple); margin-bottom:4px; font-weight:700; }
+
+  .bonus-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:44px;}
+  .bonus-card{
+    background:var(--white); border:1px solid var(--line); border-radius:20px; padding:24px;
+    box-shadow:var(--shadow-soft); position:relative; overflow:hidden; transition:transform .3s ease, box-shadow .3s ease;
+  }
+  .bonus-card:hover{ transform:translateY(-6px); box-shadow:var(--shadow); }
+  .bonus-card .tag{
+    display:inline-block; font-size:.68rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase;
+    background:var(--gold); color:var(--purple-deep); padding:5px 12px; border-radius:999px; margin-bottom:14px;
+  }
+  .bonus-shot{ display:flex; align-items:center; justify-content:center; margin-bottom:6px; min-height:190px; }
+  .bonus-shot img{ max-width:80%; max-height:230px; width:auto; filter:drop-shadow(0 18px 26px rgba(92,15,68,.2)); }
+  .bonus-card h3{font-size:1.02rem; color:var(--purple-deep); margin-bottom:8px; font-family:'Playfair Display',serif;}
+  .bonus-card p{font-size:.88rem; color:var(--ink-dim);}
+  .bonus-card .value{ margin-top:12px; font-size:.84rem; color:var(--purple); font-weight:700; }
+  .bonus-card .value s{ color:var(--ink-dim); font-weight:500; margin-right:6px; }
+
+  .proof-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:44px; }
+  .proof-card{
+    background:var(--white); border-radius:20px; overflow:hidden; box-shadow:var(--shadow-soft); border:1px solid var(--line);
+    transition:transform .35s ease, box-shadow .35s ease;
+  }
+  .proof-card:nth-child(odd){ transform:rotate(-1.4deg); }
+  .proof-card:nth-child(even){ transform:rotate(1.4deg); }
+  .proof-card:hover{ transform:rotate(0deg) translateY(-6px) scale(1.02); box-shadow:var(--shadow); }
+  .proof-card .shot{ min-height:150px; max-height:340px; overflow:hidden; display:flex; align-items:center; justify-content:center; background:var(--gold-pale); padding:10px; }
+  .proof-card .shot img{ width:100%; height:auto; max-height:320px; object-fit:contain; border-radius:8px; }
+  .proof-card .cap{ padding:16px 18px; }
+  .proof-card .cap .who{ font-size:.68rem; letter-spacing:.08em; text-transform:uppercase; color:var(--purple); font-weight:700; margin-bottom:6px; }
+  .proof-card .cap p{ font-size:.86rem; color:var(--ink-dim); }
+
+  .testi-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:44px;}
+  .testi-card{
+    background:var(--white); border:1px solid var(--line); border-radius:18px; overflow:hidden; box-shadow:var(--shadow-soft);
+    transition:transform .3s ease;
+  }
+  .testi-card:hover{ transform:translateY(-6px); }
+  .testi-card .shot{ min-height:150px; max-height:380px; overflow:hidden; display:flex; align-items:center; justify-content:center; background:var(--pink-soft); padding:10px; }
+  .testi-card .shot img{width:100%; height:auto; max-height:360px; object-fit:contain; border-radius:8px;}
+  .testi-card .cap{padding:18px 20px;}
+  .testi-card .cap .who{ font-size:.78rem; color:var(--purple-deep); font-weight:700; }
+  .testi-card .cap .who span{ font-weight:500; color:var(--ink-dim); }
+  .testi-card .cap .result{ font-size:.9rem; color:var(--purple); font-weight:700; margin-top:6px; }
+  .testi-card .cap p.txt{font-size:.86rem; color:var(--ink-dim); margin-top:8px; font-style:italic;}
+
+  .about-grid{display:grid; grid-template-columns:.85fr 1.15fr; gap:56px; align-items:center;}
+  .about-photo{ position:relative; }
+  .about-photo .frame{ border-radius:26px; overflow:hidden; box-shadow:var(--shadow); aspect-ratio:3/4; }
+  .about-photo img{width:100%; height:100%; object-fit:cover;}
+  .about-photo .float-photo{
+    position:absolute; width:38%; border-radius:16px; overflow:hidden; box-shadow:var(--shadow-lift);
+    border:4px solid var(--white); bottom:-30px; right:-40px; aspect-ratio:1/1; z-index:3;
+  }
+  .about-photo .float-photo img{ width:100%; height:100%; object-fit:cover; }
+  .about-copy p{margin-top:16px; color:var(--ink-dim); font-size:1.02rem;}
+  .about-copy .name{font-size:.85rem; letter-spacing:.1em; text-transform:uppercase; color:var(--purple); font-weight:700;}
+  .about-metrics{ display:flex; flex-wrap:wrap; gap:14px; margin-top:22px; }
+  .about-metrics .m{ background:var(--purple-pale); border-radius:14px; padding:14px 18px; text-align:center; flex:1; min-width:120px; }
+  .about-metrics .m .num{ font-family:'Playfair Display',serif; font-weight:800; font-size:1.4rem; color:var(--purple-deep); }
+  .about-metrics .m .lbl{ font-size:.7rem; color:var(--ink-dim); text-transform:uppercase; letter-spacing:.06em; margin-top:2px; }
+  .about-quote{ margin-top:22px; font-family:'Playfair Display',serif; font-style:italic; font-size:1.15rem; color:var(--purple-deep); border-left:3px solid var(--pink); padding-left:18px; }
+
+  .offer-grid{ display:grid; grid-template-columns:1fr 1.05fr; gap:56px; align-items:center; margin-top:44px; }
+  .offer-visual{ position:relative; }
+  .offer-card{
+    background:var(--white); border-radius:26px; padding:40px;
+    box-shadow:var(--shadow); border:1px solid var(--line);
+  }
+  .value-row{ display:flex; justify-content:space-between; align-items:center; padding:11px 0; border-bottom:1px dashed var(--line); font-size:.92rem; color:var(--ink); gap:12px; }
+  .value-row span.price{font-weight:700; color:var(--purple-deep); flex-shrink:0;}
+  .value-row span.price s{ color:var(--ink-dim); font-weight:500; margin-right:6px; }
+  .value-total{ display:flex; justify-content:space-between; align-items:center; padding-top:20px; margin-top:8px; font-family:'Playfair Display',serif; font-size:1.1rem; color:var(--ink-dim); }
+  .value-total s{opacity:.7;}
+  .offer-price{ text-align:center; margin-top:26px; padding-top:26px; border-top:2px solid var(--purple-pale); }
+  .offer-price .today{font-size:.8rem; letter-spacing:.1em; text-transform:uppercase; color:var(--purple); font-weight:700;}
+  .offer-price .amount{ font-family:'Playfair Display', serif; font-weight:800; font-size:3.2rem; color:var(--purple-deep); margin-top:6px; }
+  .offer-price .amount small{font-size:1.1rem; font-weight:600;}
+  .offer-urgency{ margin-top:18px; font-size:.86rem; color:var(--ink-dim); background:var(--gold-pale); border-radius:12px; padding:12px 16px; }
+
+  .guarantee-sec{ text-align:center; }
+  .guarantee-seal{ width:220px; margin:0 auto; }
+  .guarantee-sec p.lead{ max-width:560px; margin:24px auto 0; color:var(--ink-dim); font-size:1.02rem; }
+
+  .faq-list{max-width:720px; margin:40px auto 0; display:flex; flex-direction:column; gap:12px;}
+  .faq-item{ background:var(--white); border:1px solid var(--line); border-radius:16px; overflow:hidden; }
+  .faq-q{
+    width:100%; text-align:left; background:none; border:none; color:var(--purple-deep);
+    padding:20px 22px; font-size:.98rem; font-weight:700; cursor:pointer;
+    display:flex; justify-content:space-between; align-items:center; gap:16px; font-family:inherit;
+  }
+  .faq-q .plus{color:var(--pink); font-size:1.4rem; transition:transform .3s ease; flex-shrink:0;}
+  .faq-item.open .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0; overflow:hidden; transition:max-height .35s ease;}
+  .faq-a p{padding:0 22px 20px; color:var(--ink-dim); font-size:.92rem;}
+
+  .final-cta{ text-align:center; background:linear-gradient(160deg, var(--purple), var(--purple-deep)); color:var(--pink-soft); }
+  .final-cta .eyebrow{ background:rgba(255,255,255,0.12); color:var(--gold); border-color:rgba(255,255,255,0.18); }
+  .final-cta h2{ color:var(--white); margin-top:16px; font-size:clamp(1.9rem,3.8vw,2.6rem); }
+  .final-cta p.lead{max-width:600px; margin:16px auto 0; color:var(--pink-soft);}
+  .final-cta .btn-gold{margin-top:32px;}
+  .final-summary{ list-style:none; display:flex; flex-wrap:wrap; gap:10px 22px; justify-content:center; margin-top:26px; padding:0; }
+  .final-summary li{ font-size:.86rem; color:var(--pink-soft); }
+  .final-summary li b{ color:var(--gold); }
+
+  footer{background:var(--purple-deep); padding:44px 0; text-align:center;}
+  footer p{font-size:.78rem; color:rgba(255,255,255,.7);}
+  .footer-bottom{margin-top:10px; font-size:.72rem; color:rgba(255,255,255,.45);}
+
+  .sticky-cta{
+    position:fixed; bottom:0; left:0; right:0; z-index:90;
+    background:rgba(255,251,247,0.94); backdrop-filter:blur(14px);
+    border-top:1px solid var(--line); padding:14px 18px; display:none;
+    align-items:center; justify-content:center;
+  }
+
+  .reveal{opacity:1; transform:none;}
+  .reveal.animate-in{animation:revealIn .7s ease both;}
+  @keyframes revealIn{ from{opacity:0; transform:translateY(24px);} to{opacity:1; transform:translateY(0);} }
+
+  @media (max-width:900px){
+    .fit-grid{grid-template-columns:1fr;}
+    .check-grid{grid-template-columns:1fr;}
+    .bonus-grid{grid-template-columns:repeat(2,1fr);}
+    .proof-grid{ grid-template-columns:repeat(2,1fr); }
+    .testi-grid{grid-template-columns:repeat(2,1fr);}
+    .about-grid{grid-template-columns:1fr;}
+    .about-photo{max-width:340px; margin:0 auto 30px;}
+    .offer-grid{ grid-template-columns:1fr; }
+    .offer-visual{ order:2; max-width:420px; margin:0 auto; }
+    .pillar-row, .pillar-row.rev{ grid-template-columns:1fr; text-align:center; }
+    .pillar-row .pillar-copy, .pillar-row.rev .pillar-copy{ order:2; }
+    .pillar-row .pillar-shot, .pillar-row.rev .pillar-shot{ order:1; }
+    .vs-row{ grid-template-columns:1fr; text-align:center; gap:8px; padding:18px; }
+    .vs-row .arrow{ transform:rotate(90deg); }
+    .sticky-cta{display:flex;}
+    body{padding-bottom:74px;}
+  }
+  @media (max-width:640px){
+    section{padding:64px 0;}
+    .bonus-grid{grid-template-columns:1fr;}
+    .proof-grid{ grid-template-columns:1fr; }
+    .testi-grid{grid-template-columns:1fr;}
+    .offer-card{padding:28px 22px;}
+    .offer-price .amount{font-size:2.5rem;}
+    .logo{font-size:.9rem; gap:8px;}
+    .logo .stamp{width:30px; height:30px; font-size:.85rem;}
+    .about-metrics{ flex-direction:column; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="#top" class="logo">
+      <span class="stamp">✦</span>
+      <span>Mariana Reina<br><small>Creadora de Contenido</small></span>
+    </a>
+    <a href="https://pay.hotmart.com/E106128450O?off=kn9zki8m" class="btn btn-main btn-sm">Activar mi Código</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1. HERO -->
+  <section class="hero">
+    <div class="blob pink floaty-wide" style="width:420px;height:420px;top:-100px;right:-120px;"></div>
+    <div class="blob gold float-slow" style="width:360px;height:360px;bottom:-80px;left:-100px;"></div>
+    <div class="wrap hero-copy reveal">
+      <span class="eyebrow">✦ El Código Creadora Rentable™</span>
+      <h1>Tu primera marca pagada en 30 días<span class="script">sin importar cuántos seguidores tengas hoy</span></h1>
+      <p class="hero-sub">Para creadoras de contenido que quieren vivir de lo que crean, no solo publicar por publicar. En 30 días construyes el sistema que te consigue marcas y te hace cobrar lo que vales.</p>
+      <p class="hero-proof">✦ El mismo método con el que su creadora ha cerrado colaboraciones con SHEIN, Ruby Rose, Essence, Milagros y +15 marcas más.</p>
+
+      <div class="hero-visual">
+        <span class="sparkle lg hero-sparkle-1 floaty" style="--r:-8deg;">✦</span>
+        <span class="sparkle pink hero-sparkle-2 floaty-wide" style="--r:10deg;">✧</span>
+        <div class="frame">
+          <img src="https://static.wixstatic.com/media/651676_42b52eb7a6be42d5927067da8ae51295~mv2.jpg" alt="Mariana Reina">
+        </div>
+        <img class="product floaty" style="--r:-3deg;" src="https://static.wixstatic.com/media/651676_d6c37df8d89c4401821d2a36bd5f7108~mv2.png" alt="El Código Creadora Rentable — Programa completo">
+        <img class="hero-badge floaty" style="--r:6deg;" src="https://static.wixstatic.com/media/651676_e2ef81c57d1f4ae180d946a849d0efd7~mv2.png" alt="Garantía 7 días">
+      </div>
+
+      <div class="hero-cta">
+        <a href="https://pay.hotmart.com/E106128450O?off=kn9zki8m" class="btn btn-main">Quiero Activar mi Código</a>
+        <div class="hero-trust">🔒 Acceso inmediato · <b>Garantía de 7 días</b> · Pago 100% seguro</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE MARCAS -->
+  <section class="marquee-sec">
+    <p class="marquee-title">Algunas de las marcas con las que Mari ha colaborado</p>
+    <div class="marquee-track">
+      <img src="https://static.wixstatic.com/media/651676_d5839d907f974e3aaa2b49c8b595f669~mv2.png" alt="Shein">
+      <img src="https://static.wixstatic.com/media/651676_fdb40b7ff3f64b2f89d6311569eee771~mv2.png" alt="Ruby Rose">
+      <img src="https://static.wixstatic.com/media/651676_a82bbe6efbf7463fa3711d900dc60330~mv2.png" alt="Milagros">
+      <img src="https://static.wixstatic.com/media/651676_5bf9e95eed014ab4b25cf19b591537f8~mv2.png" alt="Melu by Ruby Rose">
+      <img src="https://static.wixstatic.com/media/651676_a31e272be6664a40ab1a9a2bd36231d0~mv2.png" alt="Sedal">
+      <img src="https://static.wixstatic.com/media/651676_a390939cecd84a5daf13209960c78e70~mv2.png" alt="Magic Hair">
+      <img src="https://static.wixstatic.com/media/651676_39329386fd6b4b4d844933457dc08dc0~mv2.png" alt="Self Skin">
+      <img src="https://static.wixstatic.com/media/651676_40d8caceea5b4dae927c41e926227e30~mv2.png" alt="Trendy">
+      <img src="https://static.wixstatic.com/media/651676_86e1ebc6879d45f5a362c2d64bcc3a79~mv2.png" alt="Mawie">
+      <img src="https://static.wixstatic.com/media/651676_a3e433f821ae4b5da40b2662fccbc7c4~mv2.png" alt="Oppo">
+      <img src="https://static.wixstatic.com/media/651676_2a0bd0ba196546edbdff3bb740a78c32~mv2.png" alt="Essence">
+      <img src="https://static.wixstatic.com/media/651676_4b550471bc754773b4c8c8a5af3f42f1~mv2.png" alt="Quamora Cosmetics">
+      <img src="https://static.wixstatic.com/media/651676_031cb99b35ff443ba2fbe900b2cd0eca~mv2.png" alt="Sagui Professional Makeup">
+      <img src="https://static.wixstatic.com/media/651676_4cc40cffdc314ff3b294c13e7f33143c~mv2.png" alt="Samy">
+      <img src="https://static.wixstatic.com/media/651676_219bc427af0945e99cb708c072d0040b~mv2.png" alt="Lionels Cosmetics">
+      <img src="https://static.wixstatic.com/media/651676_020808c277e94fe698b9ad9a115a578a~mv2.png" alt="Vrizz">
+      <img src="https://static.wixstatic.com/media/651676_74d499b8be6d47db8dd0497e6a87996c~mv2.png" alt="Emsa">
+      <img src="https://static.wixstatic.com/media/651676_811a0c9b5d5840f083ffaae2441ce391~mv2.png" alt="Latiderm">
+      <img src="https://static.wixstatic.com/media/651676_4d995bf15b1740fdb6d0f57a65e74504~mv2.png" alt="Lurvic">
+      <img src="https://static.wixstatic.com/media/651676_d5839d907f974e3aaa2b49c8b595f669~mv2.png" alt="Shein">
+      <img src="https://static.wixstatic.com/media/651676_fdb40b7ff3f64b2f89d6311569eee771~mv2.png" alt="Ruby Rose">
+      <img src="https://static.wixstatic.com/media/651676_a82bbe6efbf7463fa3711d900dc60330~mv2.png" alt="Milagros">
+      <img src="https://static.wixstatic.com/media/651676_5bf9e95eed014ab4b25cf19b591537f8~mv2.png" alt="Melu by Ruby Rose">
+      <img src="https://static.wixstatic.com/media/651676_a31e272be6664a40ab1a9a2bd36231d0~mv2.png" alt="Sedal">
+      <img src="https://static.wixstatic.com/media/651676_a390939cecd84a5daf13209960c78e70~mv2.png" alt="Magic Hair">
+      <img src="https://static.wixstatic.com/media/651676_39329386fd6b4b4d844933457dc08dc0~mv2.png" alt="Self Skin">
+      <img src="https://static.wixstatic.com/media/651676_40d8caceea5b4dae927c41e926227e30~mv2.png" alt="Trendy">
+      <img src="https://static.wixstatic.com/media/651676_86e1ebc6879d45f5a362c2d64bcc3a79~mv2.png" alt="Mawie">
+      <img src="https://static.wixstatic.com/media/651676_a3e433f821ae4b5da40b2662fccbc7c4~mv2.png" alt="Oppo">
+      <img src="https://static.wixstatic.com/media/651676_2a0bd0ba196546edbdff3bb740a78c32~mv2.png" alt="Essence">
+      <img src="https://static.wixstatic.com/media/651676_4b550471bc754773b4c8c8a5af3f42f1~mv2.png" alt="Quamora Cosmetics">
+      <img src="https://static.wixstatic.com/media/651676_031cb99b35ff443ba2fbe900b2cd0eca~mv2.png" alt="Sagui Professional Makeup">
+      <img src="https://static.wixstatic.com/media/651676_4cc40cffdc314ff3b294c13e7f33143c~mv2.png" alt="Samy">
+      <img src="https://static.wixstatic.com/media/651676_219bc427af0945e99cb708c072d0040b~mv2.png" alt="Lionels Cosmetics">
+      <img src="https://static.wixstatic.com/media/651676_020808c277e94fe698b9ad9a115a578a~mv2.png" alt="Vrizz">
+      <img src="https://static.wixstatic.com/media/651676_74d499b8be6d47db8dd0497e6a87996c~mv2.png" alt="Emsa">
+      <img src="https://static.wixstatic.com/media/651676_811a0c9b5d5840f083ffaae2441ce391~mv2.png" alt="Latiderm">
+      <img src="https://static.wixstatic.com/media/651676_4d995bf15b1740fdb6d0f57a65e74504~mv2.png" alt="Lurvic">
+    </div>
+  </section>
+
+  <!-- 2. PARA QUIÉN ES -->
+  <section class="section-white">
+    <div class="blob purple float-slow" style="width:300px;height:300px;top:10%;right:-80px;"></div>
+    <div class="wrap reveal">
+      <div class="center">
+        <span class="eyebrow">¿Es para ti?</span>
+        <h2 class="section-title" style="margin-top:16px;">Este programa es para ti <span class="script">si...</span></h2>
+      </div>
+      <div class="fit-grid">
+        <div class="fit-card"><span class="ic">🌱</span><div><h3>Empiezas de cero</h3><p>Grabas con el celular, no sabes cómo posicionarte y ninguna marca te ha escrito todavía.</p></div></div>
+        <div class="fit-card"><span class="ic">📵</span><div><h3>Creas contenido pero no te pagan</h3><p>Tienes seguidores y buen contenido, pero cero marcas cerradas.</p></div></div>
+        <div class="fit-card"><span class="ic">🤷🏻‍♀️</span><div><h3>Ya trabajaste con marcas, pero a ciegas</h3><p>Cobras poco, no tienes un proceso, improvisas cada mensaje.</p></div></div>
+        <div class="fit-card"><span class="ic">🔁</span><div><h3>Empezaste y lo dejaste</h3><p>Perdiste la constancia, te comparaste de más, y quieres retomar con un método real.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. QUÉ VAS A CONSEGUIR -->
+  <section style="background:var(--purple-pale);">
+    <div class="wrap reveal">
+      <div class="center">
+        <span class="eyebrow">Qué vas a conseguir</span>
+        <h2 class="section-title" style="margin-top:16px;">En 30 días, <span class="script">sales con esto</span></h2>
+      </div>
+      <div class="check-grid">
+        <div class="check-card"><span class="ic">✓</span><p>Tu primera marca ideal contactada y cerrada en 30 días.</p></div>
+        <div class="check-card"><span class="ic">✓</span><p>Un posicionamiento que te diferencia del 99% de las creadoras de tu nicho.</p></div>
+        <div class="check-card"><span class="ic">✓</span><p>Un sistema de contenido que atrae marcas y audiencia sin depender del algoritmo.</p></div>
+        <div class="check-card"><span class="ic">✓</span><p>Un planner semanal que te hace ejecutar incluso los días sin ganas.</p></div>
+        <div class="check-card"><span class="ic">✓</span><p>Un flujo de trabajo con IA que te ahorra horas de creación cada semana.</p></div>
+        <div class="check-card"><span class="ic">✓</span><p>Un kit de mensajes listo para escribirle a marcas sin sonar improvisada.</p></div>
+        <div class="check-card"><span class="ic">✓</span><p>Acompañamiento real en una comunidad privada, no solo videos grabados.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. QUÉ HAY DENTRO -->
+  <section class="section-white" id="metodo">
+    <div class="wrap reveal">
+      <div class="center">
+        <span class="eyebrow">Qué hay dentro</span>
+        <h2 class="section-title" style="margin-top:16px;">8 módulos, <span class="script">5 pilares</span></h2>
+        <p class="section-lead center">Cada pilar te deja con algo concreto, no solo teoría.</p>
+      </div>
+
+      <img class="roadmap-visual reveal" src="https://static.wixstatic.com/media/651676_b9aa3b812cf04db4a0eb8a773612932b~mv2.jpg" alt="Roadmap de 30 días — El Código Creadora Rentable">
+
+      <div class="pillar-row reveal">
+        <div class="pillar-copy">
+          <div class="pillar-num">1</div>
+          <h3>🧠 Mentalidad de Creadora Rentable</h3>
+          <p>Dejas de verte como alguien que sube contenido y empiezas a verte como una creadora con un negocio.</p>
+          <p class="deliver">Con qué sales: la mentalidad de negocio que necesitas para sostener todo el proceso.</p>
+        </div>
+        <div class="pillar-shot"><img class="floaty" style="--r:-2deg;" src="https://static.wixstatic.com/media/651676_fcdfbfa209334783a81397d05e6fee45~mv2.png" alt="Mentalidad de Creadora Rentable"></div>
+      </div>
+
+      <div class="pillar-row rev reveal">
+        <div class="pillar-copy">
+          <div class="pillar-num">2</div>
+          <h3>🎯 Posicionamiento Estratégico</h3>
+          <p>Construyes una marca personal clara y diferenciada — ya no te pareces a las demás creadoras de tu nicho.</p>
+          <p class="deliver">Con qué sales: tu marca personal, definida y lista para mostrar.</p>
+        </div>
+        <div class="pillar-shot"><img class="floaty" style="--r:2deg;" src="https://static.wixstatic.com/media/651676_8f79c9925f904efcbfd5ba8c94b6a3aa~mv2.png" alt="Posicionamiento Estratégico"></div>
+      </div>
+
+      <div class="pillar-row reveal">
+        <div class="pillar-copy">
+          <div class="pillar-num">3</div>
+          <h3>🧲 Contenido Magnético</h3>
+          <p>Creas contenido que trabaja para ti: te ven las marcas y crece tu audiencia sin depender solo del algoritmo.</p>
+          <p class="deliver">Con qué sales: un sistema de contenido que atrae marcas y audiencia al mismo tiempo.</p>
+        </div>
+        <div class="pillar-shot"><img class="floaty" style="--r:-2deg;" src="https://static.wixstatic.com/media/651676_db502821a1d14daca8e334e31645f2c5~mv2.png" alt="Contenido Magnético"></div>
+      </div>
+
+      <div class="pillar-row rev reveal">
+        <div class="pillar-copy">
+          <div class="pillar-num">4</div>
+          <h3>🛡️ Sistema Anti-Autosabotaje</h3>
+          <p>Un planner semanal que hace que procrastinar, aplazar y abandonar sea imposible: productividad, hábitos, miedo a exponerte, síndrome del impostor.</p>
+          <p class="deliver">Con qué sales: un método diario para ejecutar incluso los días sin ganas.</p>
+        </div>
+        <div class="pillar-shot"><img class="floaty" style="--r:2deg;" src="https://static.wixstatic.com/media/651676_ca2cc85e656a49238aac1041d2a54b91~mv2.png" alt="Sistema Anti-Autosabotaje"></div>
+      </div>
+
+      <div class="pillar-row reveal">
+        <div class="pillar-copy">
+          <div class="pillar-num">5</div>
+          <h3>🤖 IA Creator Framework</h3>
+          <p>Usas IA para generar ideas, hooks y guiones en minutos.</p>
+          <p class="deliver">Con qué sales: un flujo de trabajo con IA que te ahorra horas de creación cada semana.</p>
+        </div>
+        <div class="pillar-shot"><img class="floaty" style="--r:-2deg;" src="https://static.wixstatic.com/media/651676_5d01f690b0ed4de38bf786efec626e12~mv2.png" alt="IA Creator Framework"></div>
+      </div>
+
+      <p class="roadmap-value">8 módulos organizados en estos 5 pilares — valorado en $349 USD</p>
+    </div>
+  </section>
+
+  <!-- 5. SIN SISTEMA VS CON SISTEMA -->
+  <section style="background:var(--gold-pale);">
+    <div class="wrap reveal">
+      <div class="center">
+        <span class="eyebrow">El cambio real</span>
+        <h2 class="section-title" style="margin-top:16px;">Sin sistema <span class="script">vs</span> con sistema</h2>
+      </div>
+      <div class="vs-wrap">
+        <div class="vs-row"><div class="no"><b>Sin sistema</b>Publicas sin rumbo y esperas que algo funcione.</div><div class="arrow">→</div><div class="yes"><b>Con sistema</b>Cada pieza de contenido tiene un propósito claro.</div></div>
+        <div class="vs-row"><div class="no"><b>Sin sistema</b>No sabes qué cobrar ni cómo pedirlo.</div><div class="arrow">→</div><div class="yes"><b>Con sistema</b>Tienes un kit de mensajes y un precio claro para cada marca.</div></div>
+        <div class="vs-row"><div class="no"><b>Sin sistema</b>Dependes de que el algoritmo te favorezca.</div><div class="arrow">→</div><div class="yes"><b>Con sistema</b>Las marcas te contactan directamente a ti.</div></div>
+        <div class="vs-row"><div class="no"><b>Sin sistema</b>Empiezas con energía y abandonas a la semana.</div><div class="arrow">→</div><div class="yes"><b>Con sistema</b>Un planner semanal te sostiene incluso sin ganas.</div></div>
+        <div class="vs-row"><div class="no"><b>Sin sistema</b>Te quedas sin ideas y dejas de publicar.</div><div class="arrow">→</div><div class="yes"><b>Con sistema</b>Generación infinita de contenido con IA, sin bloqueos.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. STACK DE OFERTA -->
+  <section class="section-white" id="oferta">
+    <div class="wrap reveal">
+      <div class="center">
+        <span class="eyebrow">Stack de la oferta</span>
+        <h2 class="section-title" style="margin-top:16px;">Todo esto <span class="script">por hoy</span></h2>
+      </div>
+      <div class="offer-grid">
+        <div class="offer-visual">
+          <img src="https://static.wixstatic.com/media/651676_9aca55a8ff0a4611867931b807c04506~mv2.png" alt="El Código Creadora Rentable — Todo lo que incluye" style="width:100%;">
+        </div>
+        <div class="offer-card">
+          <div class="value-row"><span>El Código Creadora Rentable™ (5 pilares / 8 módulos)</span><span class="price"><s>$349</s></span></div>
+          <div class="value-row"><span>Bonus 1 · Kit de Mensajes para Contactar Marcas</span><span class="price"><s>$57</s></span></div>
+          <div class="value-row"><span>Bonus 2 · Creator Aesthetic Kit</span><span class="price"><s>$57</s></span></div>
+          <div class="value-row"><span>Bonus 3 · Calendario de Contenidos 30 Días</span><span class="price"><s>$57</s></span></div>
+          <div class="value-row"><span>Bonus 4 · Infinite Content System™</span><span class="price"><s>$65</s></span></div>
+          <div class="value-row"><span>Bonus 5 · Comunidad Privada en WhatsApp</span><span class="price">Invaluable</span></div>
+          <div class="value-row"><span>Bonus 6 · Creator OS™ (Notion)</span><span class="price"><s>$39</s></span></div>
+          <div class="value-row" style="border-bottom:none;"><span>Bonus 7 · Clase Grupal Mensual de Preguntas y Respuestas</span><span class="price"><s>$122</s></span></div>
+          <div class="value-total"><span>Valor total</span><s>+$1200 USD</s></div>
+          <div class="offer-price">
+            <div class="today">Tu inversión hoy</div>
+            <div class="amount">$147 <small>USD</small></div>
+            <a href="https://pay.hotmart.com/E106128450O?off=kn9zki8m" class="btn btn-main btn-block" style="margin-top:24px;">Sí, Quiero Entrar Hoy</a>
+            <p class="offer-urgency">⏳ Cada día que lo piensas es un día más publicando sin sistema. Empieza hoy — tienes 7 días de garantía para comprobarlo, sin letra pequeña.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. RESULTADOS REALES -->
+  <section style="background:var(--purple-pale);" id="resultados">
+    <div class="wrap reveal">
+      <div class="center">
+        <span class="eyebrow">Resultados reales</span>
+        <h2 class="section-title" style="margin-top:16px;">Esto es lo que <span class="script">este método</span> ha producido</h2>
+        <p class="section-lead center">Capturas reales — no cifras infladas. Esto es lo que le ha pasado a Mari aplicando el mismo sistema que está dentro de El Código.</p>
+      </div>
+      <div class="proof-grid">
+        <div class="proof-card">
+          <div class="shot"><img src="https://static.wixstatic.com/media/651676_63de7223cacd4ad4bd94612caa95bbc2~mv2.jpg" alt="Ruby Rose contacta a Mariana"></div>
+          <div class="cap"><p class="who">Mariana Reina · Creadora de contenido</p><p>Ruby Rose Colombia la contactó directamente: "estamos muy interesados en trabajar contigo."</p></div>
+        </div>
+        <div class="proof-card">
+          <div class="shot"><img src="https://static.wixstatic.com/media/651676_0673896a95404cd68c1723a9a456a165~mv2.jpg" alt="Milagros le paga a Mariana por su video UGC"></div>
+          <div class="cap"><p class="who">Mariana Reina · Creadora de contenido</p><p>Milagros le pagó por el video UGC entregado, siguiendo este mismo proceso.</p></div>
+        </div>
+        <div class="proof-card">
+          <div class="shot"><img src="https://static.wixstatic.com/media/651676_b9ac09ba63cf4ee9bd27a5daf47776d7~mv2.jpg" alt="Invitación oficial de SHEIN"></div>
+          <div class="cap"><p class="who">Mariana Reina · Creadora de contenido</p><p>SHEIN la invitó oficialmente a su campaña de swimwear.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. TESTIMONIOS -->
+  <section class="section-white" id="comunidad">
+    <div class="wrap reveal">
+      <div class="center">
+        <span class="eyebrow">Testimonios</span>
+        <h2 class="section-title" style="margin-top:16px;">Esto está pasando <span class="script">ahora mismo</span> en la comunidad</h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="shot"><img src="https://static.wixstatic.com/media/651676_d0ed854b639849a58a05b6dc63fd495f~mv2.jpg" alt="Maria Camila, comunidad"></div>
+          <div class="cap">
+            <p class="who">Maria Camila <span>· Comunidad de creadoras</span></p>
+            <p class="result">"Ser uno mismo sí es la clave."</p>
+            <p class="txt">"Lo que más me gusta a pesar de que fuera 'principiante' es cómo te desenvuelves, tu soltura al hablar... Me encantó que compartieras esos videos antiguos donde se ve que nada es de la noche a la mañana, sino disciplina y esfuerzo."</p>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="shot"><img src="https://static.wixstatic.com/media/651676_7194d07a3568442faf7fd01e630413e5~mv2.jpg" alt="Ashley, creadora UGC/Lifestyle"></div>
+          <div class="cap">
+            <p class="who">Ashley <span>· Lifestyle / Wellness / UGC</span></p>
+            <p class="result">Grabó, editó y publicó su propio contenido aplicando el método.</p>
+            <p class="txt">Comparte el reel que grabó y editó siguiendo el método, pidiendo feedback directo a la comunidad.</p>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="shot"><img src="https://static.wixstatic.com/media/651676_9d8b76e05a0c473481b4f3bbb967c056~mv2.jpg" alt="Alumna, ejercicio del Módulo 2"></div>
+          <div class="cap">
+            <p class="who">Alumna <span>· Módulo 2, Posicionamiento</span></p>
+            <p class="result">Ya sabe en 3 segundos quién es y para quién crea.</p>
+            <p class="txt">Completó el ejercicio de posicionamiento definiendo la creadora en la que se quiere convertir: su comunidad, su nicho y su forma de crear.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. QUIÉN SOY -->
+  <section style="background:var(--gold-pale);" id="sobre-mi">
+    <div class="wrap about-grid reveal">
+      <div class="about-photo">
+        <div class="frame"><img src="https://static.wixstatic.com/media/651676_18f5a263b6044e38a6667ee701266b08~mv2.jpg" alt="Mariana Reina"></div>
+        <div class="float-photo floaty" style="--r:-4deg;"><img src="https://static.wixstatic.com/media/651676_7b296da2574843bd941381fc80fbec1d~mv2.jpg" alt="Mariana Reina grabando contenido"></div>
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow">Quién soy</span>
+        <h2 class="section-title" style="margin-top:16px;">Soy <span class="script">Mariana Reina</span></h2>
+        <p class="name" style="margin-top:14px;">22 años · Creadora de contenido que vive de lo que le apasiona</p>
+        <p>Empecé grabando videos con el celular, sin equipo, sin seguidores y sin saber si de esto se podía vivir. Hoy es mi trabajo de tiempo completo: las marcas me buscan, viajo por proyectos y hago lo que amo todos los días.</p>
+        <p>El Código Creadora Rentable™ no es teoría: es el método que uso para ayudar a otras creadoras a dejar de ser invisibles y empezar a cobrar por lo que crean, sin importar cuántos seguidores tengan hoy.</p>
+        <div class="about-metrics">
+          <div class="m"><div class="num">22</div><div class="lbl">Años</div></div>
+          <div class="m"><div class="num">+15</div><div class="lbl">Marcas colaboradoras</div></div>
+          <div class="m"><div class="num">8 / 5</div><div class="lbl">Módulos / Pilares</div></div>
+        </div>
+        <p class="about-quote">"No necesitas miles de seguidores para que una marca te pague. Necesitas un sistema."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. GARANTIA -->
+  <section class="section-white guarantee-sec">
+    <div class="wrap reveal">
+      <img class="guarantee-seal spin-slow" src="https://static.wixstatic.com/media/651676_e2ef81c57d1f4ae180d946a849d0efd7~mv2.png" alt="Garantía de 7 días">
+      <h2 class="section-title" style="margin-top:20px;">Garantía de <span class="script">7 días</span></h2>
+      <p class="lead">Entra, revisa los módulos y comprueba si la metodología encaja contigo. Si dentro de esos 7 días consideras que no era lo que esperabas, solicitas el reembolso y te devolvemos tu inversión. Así de simple — sin letra pequeña.</p>
+    </div>
+  </section>
+
+  <!-- 11. FAQ -->
+  <section style="background:var(--purple-pale);" id="preguntas">
+    <div class="wrap reveal">
+      <div class="center">
+        <span class="eyebrow">Preguntas frecuentes</span>
+        <h2 class="section-title" style="margin-top:16px;">¿Tienes <span class="script">alguna duda?</span></h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q"><span>¿Necesito tener muchos seguidores para empezar?</span><span class="plus">+</span></button>
+          <div class="faq-a"><p>No. El método está diseñado para conseguir tu primera marca ideal y construir un sistema de monetización real aunque hoy tengas pocos seguidores.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q"><span>¿Cuánto tiempo necesito dedicarle a la semana?</span><span class="plus">+</span></button>
+          <div class="faq-a"><p>El programa está pensado para avanzar a tu ritmo. El planner semanal del Pilar 4 te ayuda a organizar tu tiempo y ejecutar incluso en los días en que no tienes ganas.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q"><span>¿Qué pasa si compro y siento que no es para mí?</span><span class="plus">+</span></button>
+          <div class="faq-a"><p>Tienes 7 días de garantía para entrar, revisar los módulos y comprobar si la metodología encaja contigo. Si no es así, solicitas el reembolso y te devolvemos tu inversión.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q"><span>¿Qué incluye exactamente mi inversión?</span><span class="plus">+</span></button>
+          <div class="faq-a"><p>Los 5 pilares / 8 módulos de El Código Creadora Rentable™, más los 7 bonos: kit de mensajes, Creator Aesthetic Kit, calendario de contenidos, Infinite Content System™, comunidad privada en WhatsApp, Creator OS™ y la clase grupal mensual.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q"><span>¿Sirve si ya tengo experiencia creando contenido UGC?</span><span class="plus">+</span></button>
+          <div class="faq-a"><p>Sí. Los 5 pilares están pensados tanto para quienes empiezan de cero como para quienes ya crean contenido y quieren profesionalizar su posicionamiento, su sistema de contenido y su monetización.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. CTA FINAL -->
+  <section class="final-cta">
+    <div class="blob pink floaty-wide" style="width:360px;height:360px;top:-80px;left:-100px; opacity:.25;"></div>
+    <div class="blob gold float-slow" style="width:300px;height:300px;bottom:-60px;right:-80px; opacity:.2;"></div>
+    <div class="wrap reveal">
+      <span class="eyebrow">Tu próximo paso</span>
+      <h2>Tu primera marca pagada <span class="script" style="color:var(--gold);">empieza hoy</span></h2>
+      <p class="lead">5 pilares, 8 módulos, 7 bonos y una comunidad real — todo por $147 en vez de +$1200.</p>
+      <ul class="final-summary">
+        <li><b>✓</b> El Código Creadora Rentable™ (5 pilares / 8 módulos)</li>
+        <li><b>✓</b> 7 bonos incluidos</li>
+        <li><b>✓</b> Comunidad privada en WhatsApp</li>
+        <li><b>✓</b> Garantía de 7 días</li>
+      </ul>
+      <a href="https://pay.hotmart.com/E106128450O?off=kn9zki8m" class="btn btn-gold">Ingresar al Código Ahora</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 El Código Creadora Rentable™ · Mariana Reina. Todos los derechos reservados.</p>
+    <p class="footer-bottom">Este sitio no está afiliado a Meta, Instagram o TikTok.</p>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <a href="https://pay.hotmart.com/E106128450O?off=kn9zki8m" class="btn btn-main btn-sm">Activar por $147</a>
+</div>
+
+<script>
+  document.querySelectorAll('.faq-item').forEach(item=>{
+    const q = item.querySelector('.faq-q');
+    const a = item.querySelector('.faq-a');
+    q.addEventListener('click', ()=>{
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(o=>{
+        if(o!==item){ o.classList.remove('open'); o.querySelector('.faq-a').style.maxHeight=null; }
+      });
+      if(isOpen){ item.classList.remove('open'); a.style.maxHeight=null; }
+      else { item.classList.add('open'); a.style.maxHeight = a.scrollHeight+'px'; }
+    });
+  });
+
+  if('IntersectionObserver' in window){
+    const revealEls = document.querySelectorAll('.reveal');
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){ e.target.classList.add('animate-in'); io.unobserve(e.target); }
+      });
+    }, {threshold:.05, rootMargin:'0px 0px -60px 0px'});
+    revealEls.forEach(el=>io.observe(el));
+  }
+
+  const header = document.querySelector('header');
+  window.addEventListener('scroll', ()=>{
+    header.style.boxShadow = window.scrollY>10 ? '0 8px 24px rgba(92,15,68,.12)' : 'none';
+  });
+</script>
+
+</body>
+</html>
